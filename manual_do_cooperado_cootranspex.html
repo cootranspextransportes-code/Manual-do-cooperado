@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manual do Cooperado - COOTRANSPEX</title>
+    <style>
+        :root {
+            --primary-color: #0d3b66;
+            --secondary-color: #114b7a;
+            --accent-color: #f4d35e;
+            --success-color: #2a9d8f;
+            --danger-color: #e63946;
+            --text-color: #2b2d42;
+            --bg-light: #f8f9fa;
+            --border-color: #e9ecef;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: var(--text-color);
+            background-color: #f1f3f5;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: #ffffff;
+            border-radius: 12px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+            overflow: hidden;
+        }
+
+        /* Top Banner Style mirroring the corporate waves */
+        .header-banner {
+            background: linear-gradient(135deg, var(--primary-color) 0%, var(--secondary-color) 70%, #1a65a4 100%);
+            color: #ffffff;
+            padding: 40px 30px;
+            position: relative;
+            border-bottom: 6px solid var(--accent-color);
+        }
+
+        .header-flex {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .header-title h1 {
+            font-size: 28px;
+            font-weight: 800;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            margin-bottom: 5px;
+        }
+
+        .header-title p {
+            font-size: 14px;
+            color: var(--accent-color);
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .somos-coop-badge {
+            background-color: rgba(255, 255, 255, 0.1);
+            border: 2px dashed rgba(255, 255, 255, 0.4);
+            padding: 10px 20px;
+            border-radius: 30px;
+            font-size: 16px;
+            font-weight: bold;
+            font-style: italic;
+            color: #a5dc86;
+        }
+
+        .content {
+            padding: 40px 30px;
+        }
+
+        h2 {
+            color: var(--primary-color);
+            font-size: 20px;
+            border-bottom: 2px solid var(--primary-color);
+            padding-bottom: 6px;
+            margin-top: 35px;
+            margin-bottom: 15px;
+            text-transform: uppercase;
+        }
+
+        h3 {
+            color: var(--secondary-color);
+            font-size: 16px;
+            margin-top: 20px;
+            margin-bottom: 10px;
+            padding-left: 8px;
+            border-left: 4px solid var(--accent-color);
+        }
+
+        p {
+            margin-bottom: 15px;
+            text-align: justify;
+            font-size: 15px;
+        }
+
+        ul, ol {
+            margin-bottom: 20px;
+            padding-left: 25px;
+        }
+
+        li {
+            margin-bottom: 8px;
+            font-size: 15px;
+        }
+
+        /* Callouts */
+        .callout {
+            background-color: var(--bg-light);
+            border-left: 4px solid var(--primary-color);
+            padding: 15px 20px;
+            margin: 20px 0;
+            border-radius: 0 8px 8px 0;
+        }
+
+        .callout-important {
+            background-color: #fffbeb;
+            border-left: 4px solid var(--accent-color);
+            padding: 15px 20px;
+            margin: 20px 0;
+            border-radius: 0 8px 8px 0;
+        }
+
+        .callout-critical {
+            background-color: #fff5f5;
+            border-left: 4px solid var(--danger-color);
+            padding: 15px 20px;
+            margin: 20px 0;
+            border-radius: 0 8px 8px 0;
+        }
+
+        .callout-critical strong {
+            color: #c53030;
+        }
+
+        /* Responsive Tables */
+        .table-responsive {
+            overflow-x: auto;
+            margin: 25px 0;
+            border-radius: 8px;
+            border: 1px solid var(--border-color);
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            text-align: left;
+            font-size: 14.5px;
+        }
+
+        th {
+            background-color: var(--primary-color);
+            color: #ffffff;
+            padding: 12px 16px;
+            font-weight: 600;
+        }
+
+        td {
+            padding: 12px 16px;
+            border-bottom: 1px solid var(--border-color);
+            background-color: #ffffff;
+        }
+
+        tr:nth-child(even) td {
+            background-color: var(--bg-light);
+        }
+
+        /* Footer styling */
+        .footer-brand {
+            background-color: var(--primary-color);
+            color: #ffffff;
+            text-align: center;
+            padding: 30px;
+            font-size: 13px;
+            border-top: 4px solid var(--accent-color);
+        }
+
+        .footer-brand p {
+            text-align: center;
+            margin-bottom: 5px;
+        }
+
+        @media (max-width: 600px) {
+            .header-banner {
+                padding: 30px 20px;
+            }
+            .content {
+                padding: 25px 20px;
+            }
+            .header-flex {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <!-- Header Banner Area -->
+        <div class="header-banner">
+            <div class="header-flex">
+                <div class="header-title">
+                    <h1>COOTRANSPEX</h1>
+                    <p>Manual do Cooperado – Cooperativa de Transporte</p>
+                </div>
+                <div class="somos-coop-badge">
+                    somos coop
+                </div>
+            </div>
+        </div>
+
+        <!-- Content Area -->
+        <div class="content">
+            
+            <h2>1. Apresentação</h2>
+            <p>Este manual tem como objetivo orientar os cooperados da <strong>COOTRANSPEX</strong> sobre as normas, responsabilidades e padrões operacionais da cooperativa, garantindo excelência na prestação de serviços, organização interna e a total satisfação dos nossos clientes.</p>
+
+            <h2>2. O que é uma Cooperativa de Transporte</h2>
+            <p>Uma cooperativa de transporte é uma organização formada por profissionais autônomos (motoristas cooperados) que se unem voluntariamente com um objetivo comum: prestar serviços de transporte com alta qualidade, segurança, organização e competitividade no mercado.</p>
+            
+            <div class="callout">
+                <strong>Pilares do Cooperativismo na Prática:</strong>
+                <ul>
+                    <li>Todos os associados são donos e usuários do negócio simultaneamente.</li>
+                    <li>Os resultados socioeconômicos são compartilhados entre os cooperados.</li>
+                    <li>Existem regras claras e padrões estritos que devem ser seguidos por todos.</li>
+                    <li>A união, ética e a disciplina coletiva garantem o crescimento sustentável de todos.</li>
+                </ul>
+            </div>
+
+            <h2>3. Estrutura e Papel Organizacional</h2>
+            
+            <h3>3.1 Diretoria Executiva</h3>
+            <p>Responsável pela gestão estratégica e administrativa geral da cooperativa:</p>
+            <ul>
+                <li>Define regras comerciais, contratos e o planejamento institucional.</li>
+                <li>Aprova e chancela alterações operacionais de relevância.</li>
+                <li>Zela pelo relacionamento e fidelização junto aos grandes clientes e empresas parceiras.</li>
+            </ul>
+
+            <h3>3.2 Líderes de Pátio</h3>
+            <p>Atuam como representantes da diretoria diretamente nas bases operacionais e no dia a dia:</p>
+            <ul>
+                <li>Garantem o cumprimento fiel de todos os procedimentos operacionais.</li>
+                <li>Apoiam os cooperados na resolução de dúvidas ou imprevistos da rotina.</li>
+                <li>Monitoram constantemente a qualidade, apresentação e pontualidade dos serviços prestados.</li>
+            </ul>
+            <div class="callout-important">
+                <strong>📌 Importante:</strong> Os líderes de pátio são os olhos da diretoria no campo para garantir que os padrões de excelência acordados com os clientes sejam cumpridos.
+            </div>
+
+            <h3>3.3 Cooperados (Motoristas)</h3>
+            <p>Os cooperados representam o núcleo da COOTRANSPEX e a linha de frente do serviço. Devem:</p>
+            <ul>
+                <li>Executar os serviços de transporte seguindo rigorosamente as normas regulamentares.</li>
+                <li>Zelar pela imagem pública da cooperativa perante passageiros e empresas.</li>
+                <li>Manter postura estritamente profissional, pontualidade rigorosa e organização do veículo.</li>
+            </ul>
+
+            <h2>4. Plantões Noturnos (Escala Semanal)</h2>
+            <p>Para garantir o atendimento contínuo exigido por nossos contratos corporativos, o regime de plantões segue diretrizes severas:</p>
+            <ul>
+                <li><strong>Organização:</strong> Os plantões são divididos em grupos semanais previamente escalados.</li>
+                <li><strong>Horário Vigente:</strong> Das 19:00 às 07:00 do dia seguinte.</li>
+                <li><strong>Disponibilidade:</strong> Os cooperados escalados devem permanecer totalmente disponíveis durante todo o período estipulado.</li>
+                <li><strong>Dever Informativo:</strong> É obrigação intransferível de cada motorista saber o dia correto do seu plantão na escala.</li>
+                <li><strong>Fila de Atendimento:</strong> Mesmo que o cooperado já tenha realizado um atendimento no plantão, havendo nova demanda ele terá que atender obrigatoriamente, independente de sua posição na fila.</li>
+                <li><strong>Isenções:</strong> Os cooperados só poderão ser liberados do plantão mediante apresentação formal de um parecer ou laudo médico validado pela gestão.</li>
+            </ul>
+            
+            <div class="callout-critical">
+                <strong>⚠️ Regra Crítica:</strong> O não atendimento a uma demanda durante o plantão sem justificativa prévia homologada constitui <strong>falta grave</strong>, gerando aplicação imediata de multa e sanções.
+            </div>
+
+            <h2>5. Procedimentos Operacionais (Roteiros e Demandas)</h2>
+
+            <h3>5.1 Confirmação de Escala</h3>
+            <ul>
+                <li>A confirmação de presença no grupo operacional deve ser realizada com no mínimo <strong>1 hora de antecedência</strong>.</li>
+                <li><strong>Critérios Obrigatórios de Apresentação:</strong>
+                    <ul>
+                        <li>Motorista devidamente fardado com o uniforme padrão.</li>
+                        <li>Veículo limpo e identificado visualmente de acordo com as normas.</li>
+                        <li>Mantas magnéticas fixadas corretamente nas portas dianteiras do automóvel.</li>
+                    </ul>
+                </li>
+                <li><strong>Antecedência:</strong> Chegar ao local de embarque com pelo menos <strong>10 minutos de antecedência</strong>.</li>
+            </ul>
+
+            <h3>5.2 Local de Embarque</h3>
+            <p>O local de embarque é sempre determinado e fixado pelo cliente. Em caso de dúvidas na localização correta, o cooperado deve acionar imediatamente o líder de pátio.</p>
+
+            <h3>5.3 Alterações de Roteiro</h3>
+            <div class="callout-important">
+                <strong>Regra de Segurança:</strong> Os passageiros não possuem autorização para alterar rotas, trajetos ou incluir paradas não previstas.
+            </div>
+            <p>Qualquer alteração de percurso deve seguir rigorosamente o seguinte fluxo de validação:</p>
+            <ol>
+                <li>Solicitação prévia enviada pela empresa/cliente à Diretoria da cooperativa.</li>
+                <li>Aprovação oficial por parte da COOTRANSPEX.</li>
+                <li>Comunicação da nova diretriz para o motorista cooperado pela Central.</li>
+            </ol>
+
+            <h3>5.4 Diretrizes de Prazos, Atrasos e Monitoramento</h3>
+            <div class="table-responsive">
+                <table>
+                    <thead>
+                        <tr>
+                            <th style="width: 35%;">Situação / Ocorrência</th>
+                            <th style="width: 65%;">Procedimento Padrão Obrigatório</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Atraso de Passageiros na Fábrica</strong></td>
+                            <td>Caso o atraso ultrapasse 20 minutos na saída programada da fábrica, a central deve ser comunicada imediatamente.</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Saída sem Passageiros</strong></td>
+                            <td>A saída do posto sem os passageiros só é permitida mediante autorização explícita e formal da central operacional.</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Atrasos Gerais na Apanha</strong></td>
+                            <td>Siga rigorosamente os acordos estabelecidos entre a empresa e a cooperativa. Valide sempre com a central antes de tomar ações autônomas.</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Compartilhamento de Localização</strong></td>
+                            <td>É obrigatório compartilhar a localização em tempo real no grupo do roteiro específico durante todo o trajeto de deslocamento para a apanha, garantindo o acesso de todos os passageiros.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <h3>5.5 Cumprimento de Roteiros</h3>
+            <p>Respeite rigorosamente a ordem cronológica e geográfica das rotas e os horários definidos, seguindo fielmente a escala fixa sem desvios voluntários de trajeto.</p>
+
+            <h2>6. Padrão de Qualidade e Atendimento</h2>
+            
+            <h3>6.1 Climatização (Ar Condicionado)</h3>
+            <p>O uso do ar condicionado é <strong>obrigatório</strong> em todas as viagens. Qualquer divergência ou problema técnico deve ser reportado imediatamente à gestão.</p>
+
+            <h3>6.2 Tecnologia de Pedágio (TAG Sem Parar)</h3>
+            <p>O uso de dispositivo de cobrança automática de pedágio (TAG Sem Parar ou similar ativo) é <strong>indispensável e obrigatório</strong> para o atendimento ágil e contínuo das empresas integradas.</p>
+
+            <h2>7. Comunicação Oficial e Central</h2>
+            <p>A central é o canal oficial e exclusivo para tomadas de decisão fora do padrão técnico, incluindo:</p>
+            <ul>
+                <li>Autorizações extraordinárias.</li>
+                <li>Dúvidas operacionais imediatas em rota.</li>
+                <li>Registro de ocorrências de trânsito, mecânicas ou imprevistos com passageiros.</li>
+            </ul>
+
+            <h2>8. Conduta Profissional</h2>
+            <p>Todo cooperado deve se guiar pelos seguintes princípios fundamentais:</p>
+            <ul>
+                <li>Pontualidade britânica e alto comprometimento com as escalas.</li>
+                <li>Tratamento polido, cordial e estritamente profissional com os passageiros.</li>
+                <li>Cuidado rigoroso com a higiene pessoal e com a limpeza interna e externa do veículo.</li>
+                <li>Zelo ativo e proteção da imagem institucional da marca <strong>COOTRANSPEX</strong>.</li>
+            </ul>
+
+            <h2>9. Regime de Penalidades</h2>
+            <p>O não cumprimento das normas estabelecidas neste manual sujeitará o cooperado a sanções administrativas proporcionais à gravidade da ocorrência:</p>
+            
+            <div class="table-responsive">
+                <table>
+                    <thead>
+                        <tr>
+                            <th style="width: 30%;">Penalidade</th>
+                            <th style="width: 70%;">Exemplo de Fato Gerador</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Advertência Formal</strong></td>
+                            <td>Atrasos leves sem aviso prévio, falta de asseio pontual no veículo ou uniforme incompleto.</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Multa Administrativa</strong></td>
+                            <td>Reincidência em advertências, descumprimento de rotas ou ausência de compartilhamento de localização.</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Suspensão</strong></td>
+                            <td>Falta injustificada em plantões noturnos escalados ou insubordinação às orientações dos líderes de pátio.</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Desligamento / Exclusão</strong></td>
+                            <td>Faltas graves reincidentes, má conduta severa com passageiros ou atos que gerem prejuízo moral/financeiro grave à cooperativa.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <h2>10. Regulamento da Fila na Base</h2>
+            <p>A ordenação e distribuição das viagens prioritárias de retorno para a base ocorrem sob regras claras de rotatividade:</p>
+            <ul>
+                <li>O cooperado que deseja entrar na escala de viagens prioritárias para a base deverá, obrigatoriamente, registrar o seu nome na lista oficial (Fila da Base).</li>
+                <li>Assim que a demanda surgir, o cooperado da vez poderá realizar a viagem ou passá-la para outro associado interessado na lista.</li>
+                <li>Se a viagem for assumida por outro cooperado, o motorista que passou a vez será posicionado automaticamente no <strong>final da fila</strong>.</li>
+                <li>O motorista que assumiu e realizou a viagem será posicionado como <strong>penúltimo</strong> da lista, garantindo a rotatividade justa do sistema.</li>
+                <li>Caso não haja nenhum interessado voluntário na fila da base, a viagem retornará obrigatoriamente para o associado da vez da escala, que deverá realizá-la obrigatoriamente sob risco de penalização administrativa por recusa de serviço.</li>
+                <li><strong>Flexibilidade:</strong> O cooperado tem a opção de não participar da lista da fila da base, hipótese em que aceitará corridas exclusivamente por meio de ligações diretas ou chamados abertos no grupo operacional geral.</li>
+            </ul>
+
+            <h2>11. Considerações Finais</h2>
+            <p>A solidez e o prestígio da <strong>COOTRANSPEX</strong> no mercado corporativo de transporte dependem diretamente do compromisso diário de cada cooperado. O cumprimento integral deste manual garante a manutenção da qualidade dos serviços, a plena satisfação das empresas clientes e a prosperidade financeira coletiva de toda a nossa comunidade cooperativa.</p>
+
+        </div>
+
+        <!-- Footer Area -->
+        <div class="footer-brand">
+            <p><strong>COOTRANSPEX – Cooperando com Você</strong></p>
+            <p>FROTA MODERNA • EXCELÊNCIA EM SERVIÇO • SEGURANÇA • ESPÍRITO COOPERATIVISTA</p>
+        </div>
+    </div>
+
+</body>
+</html>
